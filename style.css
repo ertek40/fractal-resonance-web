@@ -466,14 +466,23 @@ h1 {
   align-items: center;
   max-width: 1080px;
   margin: 0 auto;
-  padding: 0.8rem 2rem;
+  padding: 12px 24px;
 }
 
 .nav-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   font-weight: 600;
-  font-size: 21px;
-  color: var(--text-main);
+  font-size: 19px;
   letter-spacing: -0.01em;
+}
+
+.nav-logo {
+  height: 24px;
+  width: auto;
+  mix-blend-mode: darken; /* Makes the white background transparent against the light nav */
+  border-radius: 50%;
 }
 
 .nav-actions {
